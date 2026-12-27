@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  line-height: 1.7;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+.container {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.site-header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 48px 0 36px;
+}
+
+.site-header h1 {
+  font-size: 2rem;
+  letter-spacing: 0.03em;
+}
+
+.subtitle {
+  color: #cbd5e1;
+  margin-top: 6px;
+  font-size: 0.95rem;
+}
+
+.nav-links {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.9rem;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover {
+  border-bottom-color: #38bdf8;
+  color: #ffffff;
+}
+
+.section {
+  padding: 40px 0 8px;
+}
+
+.section h2 {
+  font-size: 1.4rem;
+  color: #0f172a;
+  margin-bottom: 16px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #2563eb;
+  display: inline-block;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+.detail-list {
+  padding-left: 18px;
+}
+
+.detail-list li {
+  margin-bottom: 8px;
+}
+
+.tag-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tag-list li {
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+.link-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 6px 14px;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.link-btn:hover {
+  background-color: #1d4ed8;
+}
+
+.site-footer {
+  margin-top: 56px;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #64748b;
+  border-top: 1px solid #e2e8f0;
+}
