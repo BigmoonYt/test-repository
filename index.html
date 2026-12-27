@@ -10,7 +10,7 @@
   <header class="site-header">
     <div class="container">
       <h1>Yuto Otuki</h1>
-      <p class="subtitle">【大学名】大学院 【研究科・専攻名】 修士【1/2】年 / エンジニア志望</p>
+      <p class="subtitle">長岡技術科学大学 工学課程 機械工学分野 学部4年（来年度 大学院進学予定）</p>
       <nav class="nav-links">
         <a href="#about">About</a>
         <a href="#research">Research</a>
@@ -26,42 +26,74 @@
     <section id="about" class="section">
       <h2>About</h2>
       <p>
-        大学院では【研究分野・テーマの要約】に取り組んでいます。
-        ハードウェア／ソフトウェアの両面から課題を構造化し、実際に動く仕組みとして形にすることを強みとしています。
-        就職後は【目指す領域（例：FA・ロボティクス／装置設計／制御開発など）】で、ものづくりの現場を支える技術者を目指しています。
+        高専・大学を通じてロボコンに取り組み、高専ロボコン全国大会（本田技研賞受賞）や学生ロボコン全国ベスト8（鹿島建設賞受賞）など、機械設計からチームでのものづくりに一貫して注力してきました。
+        また、自律走行ロボット開発（つくばチャレンジ）や学会発表（ロボメッカ in 山形）を通じて、電装・センサ統合の経験も積んでいます。
+        現在は長岡技術科学大学にて、CAE解析（ANSYS）を用いた安全評価研究に取り組んでおり、設計・シミュレーション・実機検証を往復しながら課題を形にすることを強みとしています。
       </p>
     </section>
 
     <!-- 研究内容 -->
     <section id="research" class="section">
       <h2>Research（研究内容）</h2>
-      <div class="card">
-        <h3>【研究タイトルをここに記載】</h3>
-        <p class="meta">所属：【研究室名】 / 期間：202X年X月 〜 現在</p>
+
+      <div class="card" style="margin-bottom: 20px;">
+        <h3>ANSYSを用いたドローン衝突時の発熱による可燃性ガス引火リスク評価</h3>
+        <p class="meta">長岡技術科学大学 学部4年（現在）</p>
         <ul class="detail-list">
-          <li><strong>背景・課題：</strong>【既存手法の課題や、なぜこの研究が必要なのかを1〜2行で】</li>
-          <li><strong>アプローチ：</strong>【使用した手法・シミュレーション・実験装置・プログラミング言語など】</li>
-          <li><strong>成果・結果：</strong>【数値で示せる結果や学会発表実績など（例：精度を○%向上、○○学会にて発表）】</li>
+          <li><strong>背景・課題：</strong>産業現場やプラント等におけるドローン活用が進む中、衝突時に発生する摩擦熱・衝撃熱が可燃性ガスへ引火する安全リスクの定量評価が求められています。</li>
+          <li><strong>アプローチ：</strong>解析ソフト ANSYS を用い、衝突時の熱発生および熱伝導・温度上昇の挙動をシミュレーションによって評価。</li>
+          <li><strong>現在・今後：</strong>【必要に応じて条件や現時点で得られている知見を追記】</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>自律走行ロボットの開発（つくばチャレンジ）</h3>
+        <p class="meta">高専 4〜5年</p>
+        <ul class="detail-list">
+          <li><strong>概要：</strong>実環境での自律移動ロボット競技「つくばチャレンジ」への参加を目的に、4・5年次を通じて機体およびシステム開発を推進。</li>
+          <li><strong>担当領域：</strong>機体の機械設計、RTK-GNSS・LiDAR周りの統合、モータードライバーの選定を担当。</li>
+          <li><strong>成果：</strong>5年次には実際に大会へ出場し、約400〜500mの自律走行に成功。</li>
         </ul>
       </div>
     </section>
 
-    <!-- 制作物・開発実績 -->
+    <!-- 制作物・課外活動・学会発表 -->
     <section id="projects" class="section">
-      <h2>Projects（制作物・実績）</h2>
+      <h2>Projects &amp; Activities（実績・活動）</h2>
       <div class="grid">
         <div class="card">
-          <h3>【制作物・プロジェクト名 1】</h3>
-          <p class="meta">使用技術：Python / OpenCV / CAD など</p>
-          <p>【何を作ったか、どんな工夫をしたか、結果どうなったかを2〜3行で記載します。】</p>
-          <a class="link-btn" href="https://github.com/BigmoonYt/【リポジトリ名】" target="_blank" rel="noopener">GitHubで見る</a>
+          <h3>学生ロボコン（全国ベスト8・鹿島建設賞）</h3>
+          <p class="meta">長岡技術科学大学 / 全国大会ベスト8</p>
+          <p>
+            大学時代も学生ロボコンに取り組み、全国ベスト8という成績を収めるとともに「鹿島建設賞」を受賞しました。
+            【担当した機構や工夫した点があれば1〜2行追記するとさらに強力になります】
+          </p>
         </div>
 
         <div class="card">
-          <h3>【制作物・プロジェクト名 2】</h3>
-          <p class="meta">使用技術：C++ / Arduino / ROS など</p>
-          <p>【授業課題や個人開発、ハッカソンなどでの開発物を記載します。チーム開発なら自分の担当箇所を明記すると伝わりやすいです。】</p>
-          <a class="link-btn" href="https://github.com/BigmoonYt/【リポジトリ名】" target="_blank" rel="noopener">GitHubで見る</a>
+          <h3>高専ロボコン（全国大会出場・本田技研賞）</h3>
+          <p class="meta">高専 1〜4年 / 主担当：機械設計</p>
+          <p>
+            4年間継続して高専ロボコンに参加し、主に機構・フレームなどの機械設計を担当。
+            4年次には全国大会へ出場し、「本田技研賞」を受賞しました。設計から製作・調整までの実践的な開発経験を積みました。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>歩行支援ロボットの開発（ポスター発表）</h3>
+          <p class="meta">ロボメッカ in 山形 / 学会発表</p>
+          <p>
+            歩行支援ロボットの開発に取り組み、その成果をロボティクス・メカトロニクス講演会（ロボメッカ）in 山形にてポスター発表しました。
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>3Dプリンターによる試作・ものづくり</h3>
+          <p class="meta">趣味・個人活動</p>
+          <p>
+            趣味で3Dプリンターを活用し、機構試作や日常で使う治具・パーツの設計・出力を行っています。
+            【作ったものの写真やGitHubリポジトリがあればリンクを追加できます】
+          </p>
         </div>
       </div>
     </section>
@@ -73,20 +105,21 @@
         <div class="card">
           <h3>技術スタック・ツール</h3>
           <ul class="tag-list">
-            <li>Python</li>
-            <li>C / C++</li>
-            <li>MATLAB / Simulink</li>
-            <li>CAD（SolidWorks 等）</li>
+            <li>ANSYS（熱・衝突解析）</li>
+            <li>機械設計 / CAD</li>
+            <li>3Dプリンター</li>
+            <li>RTK-GNSS / LiDAR</li>
+            <li>モータードライバー選定</li>
             <li>Git / GitHub</li>
             <li>VS Code</li>
           </ul>
         </div>
         <div class="card">
-          <h3>学歴・資格</h3>
+          <h3>学歴・受賞歴</h3>
           <ul class="detail-list">
-            <li>202X年3月：【大学名・学部】 卒業</li>
-            <li>202X年4月：【大学院・専攻】 入学（202X年3月修了見込）</li>
-            <li>資格・スコア：【TOEIC ○○点 / 基本情報技術者 など】</li>
+            <li>高専 卒業（高専ロボコン全国大会 本田技研賞 / つくばチャレンジ出場 / ロボメッカ発表）</li>
+            <li>現在：長岡技術科学大学 工学課程 機械工学分野 4年（学生ロボコン 全国ベスト8・鹿島建設賞）</li>
+            <li>来年度：同大学大学院 進学予定</li>
           </ul>
         </div>
       </div>
